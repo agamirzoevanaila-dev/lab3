@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+}
+h1, h2{
+    font-family: 'Pasifico', sans-serif;
+}
+h2{
+    font-family: 'Montserrat', sans-serif;
+}
+article{
+    margin-bottom: 30px;
+}
+button{
+    background-color:rgb(228, 191, 166);
+    width:170px;
+    font-size: 16px;
+    height:auto;
+
+}
+footer{
+    padding: 20px;
+    margin-top: 30px;
+    margin-top: 17px;
+    background-color: rgb(223, 205, 181);
+    border-top: 4px solid #8b5e3c;
+}
+header{
+    border-bottom: 4px solid #8b5e3c;
+    padding: 20px;
+    background-color:rgb(223, 205, 181);
+}
+nav a:hover {
+    color: brown;
+}
+button:hover {
+    background-color: #8b5e3c;
+}
+
+.main-img {
+    width: 300px;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+}
+.small img {
+    width: 60px;
+    height: 90px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+.product-page {
+    padding: 30px;
+}
+.product-page h1 {
+    margin-bottom: 25px;
+}
+.card {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+.info-page {
+    padding: 30px;
+}
+.info-page h1 {
+    margin-bottom: 20px;
+}
+.payment-selection {
+    margin-bottom: 40px;
+}
+.payment-box {
+    padding: 20px;
+    border: 2px solid #8b6f47;
+    background-color: rgb(255, 248, 240);
+    position: relative;
+}
+.payment-box p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.payment-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.pay-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: white;
+}
+.pay-item img {
+    width: 60px;
+    height: 40px;
+    object-fit: contain;
+}
+.delivery-section {
+    margin-bottom: 40px;
+}
+
+.delivery-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(252, 252, 252);
+}
+
+.delivery-table th,
+.delivery-table td {
+    border: 1px solid #8b6f47;
+    padding: 12px;
+    text-align: left;
+}
+
+.delivery-table th {
+    background-color: rgb(223, 205, 181);
+}

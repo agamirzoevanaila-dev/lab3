@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-image: url("7.jpg");
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.text {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(196, 94, 142, 0.828);
+}
